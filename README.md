@@ -1,1 +1,1 @@
-# SPAAM-Summer-School
+# SPAAM-Summer-SchoolJust an example repo
